@@ -338,5 +338,4 @@ docker compose exec backend python create_owner.py
 
 Then visit http://localhost:8080.
 
-**Both the SmartDukaan frontend and backend run inside Docker. You do
-not need to start either service manually on your computer.**
+**Both the SmartDukaan frontend and backend run inside Docker. **
