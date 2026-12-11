@@ -88,22 +88,6 @@ volumes:
 
 ### What the settings mean
 
--   `image`: the image Docker downloads from Docker Hub.
--   `ports`: maps a computer port (left side) to a container port (right
-    side).
--   `environment`: sets the backend database location and optional
-    catalogue API key.
--   `volumes`: keeps the SQLite database outside the container's
-    temporary writable layer.
--   `depends_on`: starts the backend service before the frontend; it
-    does not guarantee the backend is fully ready immediately.
--   `restart`: asks Docker to restart the container after certain exits
-    or Docker restarts.
-
-Keep the Compose service name `backend`. The frontend Nginx
-configuration must proxy API requests to `http://backend:8000`. Do not
-change this internal address unless you also update and republish the
-frontend image.
 
 ## 5. Download the images
 
