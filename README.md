@@ -61,7 +61,7 @@ The file should contain:
 ``` yaml
 services:
   backend:
-    image: YOUR_DOCKERHUB_USERNAME/smartdukaan-backend:1.0
+    image: itstiwari/smartdukaan-backend:1.0
     container_name: smartdukaan-backend
     ports:
       - "8000:8000"
@@ -73,7 +73,7 @@ services:
     restart: unless-stopped
 
   frontend:
-    image: YOUR_DOCKERHUB_USERNAME/smartdukaan-frontend:1.0
+    image: itstiwari/smartdukaan-frontend:1.0
     container_name: smartdukaan-frontend
     ports:
       - "8080:80"
@@ -85,11 +85,6 @@ volumes:
   smartdukaan_data:
 ```
 
-**The publisher must replace** both occurrences of
-`YOUR_DOCKERHUB_USERNAME` with the actual Docker Hub username before
-publishing the Compose file. For example, if the username is
-`exampleuser`, use `exampleuser/smartdukaan-backend:1.0` and
-`exampleuser/smartdukaan-frontend:1.0`.
 
 ### What the settings mean
 
