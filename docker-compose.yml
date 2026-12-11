@@ -1,10 +1,7 @@
 
 services:
   backend:
-    image: smartdukaan-backend:1.0
-    build:
-      context: ./backend
-      dockerfile: Dockerfile
+    image: itstiwari/smartdukaan-backend:1.0
     container_name: smartdukaan-backend
     ports:
       - "8000:8000"
@@ -16,10 +13,7 @@ services:
     restart: unless-stopped
 
   frontend:
-    image: smartdukaan-frontend:1.0
-    build:
-      context: ./frontend
-      dockerfile: Dockerfile
+    image: itstiwari/smartdukaan-frontend:1.0
     container_name: smartdukaan-frontend
     ports:
       - "8080:80"
