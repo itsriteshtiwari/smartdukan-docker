@@ -1,0 +1,31 @@
+
+services:
+  backend:
+    image: smartdukaan-backend:1.0
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: smartdukaan-backend
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: sqlite:////data/smartdukaan.db
+      OPENMRP_API_KEY: ${OPENMRP_API_KEY:-}
+    volumes:
+      - smartdukaan_data:/data
+    restart: unless-stopped
+
+  frontend:
+    image: smartdukaan-frontend:1.0
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: smartdukaan-frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  smartdukaan_data:
