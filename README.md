@@ -4,11 +4,7 @@ Run SmartDukaan on your own computer using the published frontend and
 backend Docker images. You do **not** need to install Python, Node.js,
 React, or FastAPI.
 
-> **Publisher note:** Before committing this README and the Compose
-> file, replace `YOUR_DOCKERHUB_USERNAME` with the Docker Hub username
-> that owns these public images: -
-> `YOUR_DOCKERHUB_USERNAME/smartdukaan-frontend:1.0` -
-> `YOUR_DOCKERHUB_USERNAME/smartdukaan-backend:1.0`
+
 
 ## 1. Requirements
 
