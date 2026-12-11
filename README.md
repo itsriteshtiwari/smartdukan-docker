@@ -86,8 +86,6 @@ volumes:
 ```
 
 
-### What the settings mean
-
 
 ## 5. Download the images
 
@@ -99,14 +97,6 @@ docker compose pull
 ```
 
 Compose reads the image names in the file and downloads both images.
-
-If the repositories are private, the owner must grant you access. Then
-log in:
-
-``` powershell
-docker login
-docker compose pull
-```
 
 If you see `pull access denied`, check the username, repository names,
 tag, repository visibility, and permissions.
@@ -130,9 +120,6 @@ Open:
 -   **SmartDukaan website:** http://localhost:8080
 -   **Backend API documentation:** http://localhost:8000/docs
 
-The website should send API requests through the frontend's Nginx proxy.
-You do not need to run a local React development server or local Python
-backend.
 
 ## 7. Create your owner account
 
@@ -248,11 +235,11 @@ When the publisher releases a new tag, for example `1.1`, update both
 image tags in `docker-compose.yml`:
 
 ``` yaml
-image: YOUR_DOCKERHUB_USERNAME/smartdukaan-backend:1.1
+image: itstiwari/smartdukaan-backend:1.1
 ```
 
 ``` yaml
-image: YOUR_DOCKERHUB_USERNAME/smartdukaan-frontend:1.1
+image: itstiwari/smartdukaan-frontend:1.1
 ```
 
 Then run:
