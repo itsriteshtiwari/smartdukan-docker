@@ -33,14 +33,7 @@ the prebuilt images.
   Frontend   `smartdukaan-frontend:1.0`                 80                    8080
   Backend    `smartdukaan-backend:1.0`                8000                    8000
 
-The browser opens the frontend at `http://localhost:8080`. Nginx in the
-frontend container forwards `/api/` requests to the backend service over
-Docker's private network at `http://backend:8000`. The backend runs
-inside its own container; you do not need to start FastAPI separately.
 
-The SQLite database is stored in the named Docker volume
-`smartdukaan_data`, so it remains when containers are removed and
-recreated, provided the volume is not deleted.
 
 ## 3. Get the deployment files
 
